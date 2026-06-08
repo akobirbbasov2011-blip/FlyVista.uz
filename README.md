@@ -1,0 +1,2 @@
+# FlyVista.uz
+FlyVista.uz
